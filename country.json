@@ -1,0 +1,933 @@
+{
+  "name": "Somalia",
+  "slug": "somalia",
+  "iso2": "SO",
+  "accent": "#4189DD",
+  "capital": "Mogadishu",
+  "officialName": "Federal Republic of Somalia",
+  "tagline": "Villa Somalia and federal member state desks, from Mogadishu outward",
+  "population": "≈18 million",
+  "departmentsOnline": 16,
+  "languages": [
+    "Somali",
+    "Arabic"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Separates federal ministries from federal member state offices",
+    "Names Banadir, Puntland, Jubaland, Hirshabelle, Galmudug and South West",
+    "Keeps Somaliland's separate administration out of Mogadishu's filing path"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "interior",
+    "internal-security"
+  ],
+  "nationalFocus": "Federal health referrals, national examinations, and immigration documents issued from Mogadishu.",
+  "geo": {
+    "levels": [
+      "Federal member state",
+      "Region",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Banadir",
+        "districts": [
+          {
+            "name": "Banadir",
+            "areas": [
+              "Hodan",
+              "Wadajir",
+              "Hamar Weyne",
+              "Dharkenley"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South West State",
+        "districts": [
+          {
+            "name": "Bay",
+            "areas": [
+              "Baidoa",
+              "Buurhakaba"
+            ]
+          },
+          {
+            "name": "Lower Shabelle",
+            "areas": [
+              "Marka",
+              "Afgooye"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jubaland",
+        "districts": [
+          {
+            "name": "Lower Juba",
+            "areas": [
+              "Kismayo",
+              "Afmadow"
+            ]
+          },
+          {
+            "name": "Gedo",
+            "areas": [
+              "Luuq",
+              "Beled Hawo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hirshabelle",
+        "districts": [
+          {
+            "name": "Hiran",
+            "areas": [
+              "Beledweyne",
+              "Buloburde"
+            ]
+          },
+          {
+            "name": "Middle Shabelle",
+            "areas": [
+              "Jowhar",
+              "Balcad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Galmudug",
+        "districts": [
+          {
+            "name": "Galguduud",
+            "areas": [
+              "Dhusamareb",
+              "Adado"
+            ]
+          },
+          {
+            "name": "Mudug",
+            "areas": [
+              "Galkayo",
+              "Hobyo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Puntland",
+        "districts": [
+          {
+            "name": "Nugaal",
+            "areas": [
+              "Garowe",
+              "Eyl"
+            ]
+          },
+          {
+            "name": "Bari",
+            "areas": [
+              "Bosaso",
+              "Qardho"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The president is elected by parliament, appoints the prime minister, and the Council of Ministers needs a vote of confidence.",
+  "executive": "Checked 2 December 2026: President Hassan Sheikh Mohamud is head of state. Prime Minister Hamza Abdi Barre leads the federal Council of Ministers in Mogadishu.",
+  "repoDescription": "Citizen desk for Somalia built around the federal Council of Ministers in Mogadishu under Prime Minister Hamza Abdi Barre and President Hassan Sheikh Mohamud. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://opm.gov.so/",
+    "https://mof.gov.so/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health of the Federal Government",
+      "icon": "HeartPulse",
+      "description": "The federal health ministry supports national hospitals, outbreak response and the standards federal member states use in their own clinics.",
+      "services": [
+        {
+          "name": "Federal hospital referral",
+          "description": "Request a referral from a member-state hospital to a federal hospital in Mogadishu."
+        },
+        {
+          "name": "Outbreak notice",
+          "description": "Read a federal outbreak notice that member-state health offices are asked to follow."
+        },
+        {
+          "name": "Essential medicines list",
+          "description": "Check whether a medicine is on the federal essential medicines list."
+        }
+      ],
+      "commonIssues": [
+        "Federal hospital referral does not show the applicant in Somalia",
+        "Outbreak notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health of the Federal Government record"
+      ],
+      "documentTips": [
+        "Start Federal hospital referral only after the identity document matches the spelling held by Ministry of Health of the Federal Government.",
+        "Keep the receipt for Outbreak notice; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Federal hospital referral",
+              "body": "Check that Ministry of Health of the Federal Government is the body that accepts Federal hospital referral for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Federal hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Federal hospital referral and save the reference number. Use it if you later ask about Essential medicines list."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Culture and Higher Education",
+      "icon": "GraduationCap",
+      "description": "National examinations, higher-education recognition and cultural programmes at federal level are run by this ministry.",
+      "services": [
+        {
+          "name": "National examination entry",
+          "description": "Enter a candidate for the federal secondary examination."
+        },
+        {
+          "name": "Certificate recognition",
+          "description": "Ask the ministry to recognise a certificate for federal employment or university entry."
+        },
+        {
+          "name": "Higher-education registration",
+          "description": "Check whether a university is registered with the federal ministry."
+        }
+      ],
+      "commonIssues": [
+        "National examination entry does not show the applicant in Somalia",
+        "Certificate recognition was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Culture and Higher Education record"
+      ],
+      "documentTips": [
+        "Start National examination entry only after the identity document matches the spelling held by Ministry of Education, Culture and Higher Education.",
+        "Keep the receipt for Certificate recognition; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National examination entry",
+          "steps": [
+            {
+              "title": "Confirm National examination entry",
+              "body": "Check that Ministry of Education, Culture and Higher Education is the body that accepts National examination entry for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National examination entry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National examination entry and save the reference number. Use it if you later ask about Higher-education registration."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance of the Federal Government",
+      "icon": "Banknote",
+      "description": "The federal budget, the Somali shilling, customs policy and treasury payments are the finance ministry's responsibility in Mogadishu.",
+      "services": [
+        {
+          "name": "Federal tax registration",
+          "description": "Register with the federal revenue authority for a tax file in Mogadishu."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Lodge a customs declaration under the federal customs procedure."
+        },
+        {
+          "name": "Treasury payment reference",
+          "description": "Use the treasury reference quoted on a federal assessment."
+        }
+      ],
+      "commonIssues": [
+        "Federal tax registration does not show the applicant in Somalia",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance of the Federal Government record"
+      ],
+      "documentTips": [
+        "Start Federal tax registration only after the identity document matches the spelling held by Ministry of Finance of the Federal Government.",
+        "Keep the receipt for Customs declaration; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal tax registration",
+          "steps": [
+            {
+              "title": "Confirm Federal tax registration",
+              "body": "Check that Ministry of Finance of the Federal Government is the body that accepts Federal tax registration for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Federal tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Federal tax registration and save the reference number. Use it if you later ask about Treasury payment reference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs and International Cooperation",
+      "icon": "Globe",
+      "description": "Somali missions abroad, treaties and international cooperation are directed by this ministry.",
+      "services": [
+        {
+          "name": "Consular help abroad",
+          "description": "Contact a Somali embassy after a lost passport or an emergency abroad."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Ask how a Somali public document is legalised for use abroad."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Book a consular appointment at a named Somali mission."
+        }
+      ],
+      "commonIssues": [
+        "Consular help abroad does not show the applicant in Somalia",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs and International Cooperation record"
+      ],
+      "documentTips": [
+        "Start Consular help abroad only after the identity document matches the spelling held by Ministry of Foreign Affairs and International Cooperation.",
+        "Keep the receipt for Document legalisation; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular help abroad",
+          "steps": [
+            {
+              "title": "Confirm Consular help abroad",
+              "body": "Check that Ministry of Foreign Affairs and International Cooperation is the body that accepts Consular help abroad for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular help abroad. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular help abroad and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior, Federal Affairs and Reconciliation",
+      "icon": "Landmark",
+      "description": "Federal affairs with member states, reconciliation files and internal security coordination sit with the interior ministry.",
+      "services": [
+        {
+          "name": "Federal-member-state coordination note",
+          "description": "Ask which federal office handles a dispute that involves a member-state ministry."
+        },
+        {
+          "name": "Reconciliation file status",
+          "description": "Ask the status of a reconciliation file lodged with the ministry."
+        },
+        {
+          "name": "Civil registration pointer",
+          "description": "Find whether a birth record is held locally or must be raised with the federal office."
+        }
+      ],
+      "commonIssues": [
+        "Federal-member-state coordination note does not show the applicant in Somalia",
+        "Reconciliation file status was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Interior, Federal Affairs and Reconciliation record"
+      ],
+      "documentTips": [
+        "Start Federal-member-state coordination note only after the identity document matches the spelling held by Ministry of Interior, Federal Affairs and Reconciliation.",
+        "Keep the receipt for Reconciliation file status; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal-member-state coordination note",
+          "steps": [
+            {
+              "title": "Confirm Federal-member-state coordination note",
+              "body": "Check that Ministry of Interior, Federal Affairs and Reconciliation is the body that accepts Federal-member-state coordination note for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Federal-member-state coordination note. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Federal-member-state coordination note and save the reference number. Use it if you later ask about Civil registration pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-security",
+      "name": "Ministry of Internal Security",
+      "icon": "Shield",
+      "description": "The Somali Police Force and internal security policy at federal level report through this ministry.",
+      "services": [
+        {
+          "name": "Police report in Banadir",
+          "description": "Obtain a police report number from the Somali Police Force in Mogadishu."
+        },
+        {
+          "name": "Security clearance query",
+          "description": "Ask what a federal security clearance requires for a public post."
+        },
+        {
+          "name": "Lost document police stamp",
+          "description": "Get the police stamp required before a replacement travel document."
+        }
+      ],
+      "commonIssues": [
+        "Police report in Banadir does not show the applicant in Somalia",
+        "Security clearance query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Security record"
+      ],
+      "documentTips": [
+        "Start Police report in Banadir only after the identity document matches the spelling held by Ministry of Internal Security.",
+        "Keep the receipt for Security clearance query; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report in Banadir",
+          "steps": [
+            {
+              "title": "Confirm Police report in Banadir",
+              "body": "Check that Ministry of Internal Security is the body that accepts Police report in Banadir for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Police report in Banadir. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Police report in Banadir and save the reference number. Use it if you later ask about Lost document police stamp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Constitutional Affairs",
+      "icon": "Scale",
+      "description": "Federal courts, constitutional questions and the attorney general's work are coordinated by the justice ministry.",
+      "services": [
+        {
+          "name": "Federal court filing",
+          "description": "File a matter in the federal court that has jurisdiction."
+        },
+        {
+          "name": "Attorney general complaint",
+          "description": "Lodge a complaint with the Office of the Attorney General."
+        },
+        {
+          "name": "Constitutional reference",
+          "description": "Ask whether a question must go to the constitutional court."
+        }
+      ],
+      "commonIssues": [
+        "Federal court filing does not show the applicant in Somalia",
+        "Attorney general complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Constitutional Affairs record"
+      ],
+      "documentTips": [
+        "Start Federal court filing only after the identity document matches the spelling held by Ministry of Justice and Constitutional Affairs.",
+        "Keep the receipt for Attorney general complaint; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal court filing",
+          "steps": [
+            {
+              "title": "Confirm Federal court filing",
+              "body": "Check that Ministry of Justice and Constitutional Affairs is the body that accepts Federal court filing for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Federal court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Federal court filing and save the reference number. Use it if you later ask about Constitutional reference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence of the Federal Government",
+      "icon": "Shield",
+      "description": "The Somali National Army and defence policy are directed by this ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Recruitment enquiry",
+          "description": "Ask the ministry how recruitment into the Somali National Army is announced."
+        },
+        {
+          "name": "Veterans query",
+          "description": "Ask which office records service for a former member of the national army."
+        },
+        {
+          "name": "Defence land query",
+          "description": "Ask whether a site is recorded as defence land before building."
+        }
+      ],
+      "commonIssues": [
+        "Recruitment enquiry does not show the applicant in Somalia",
+        "Veterans query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence of the Federal Government record"
+      ],
+      "documentTips": [
+        "Start Recruitment enquiry only after the identity document matches the spelling held by Ministry of Defence of the Federal Government.",
+        "Keep the receipt for Veterans query; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Recruitment enquiry",
+          "steps": [
+            {
+              "title": "Confirm Recruitment enquiry",
+              "body": "Check that Ministry of Defence of the Federal Government is the body that accepts Recruitment enquiry for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Recruitment enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Recruitment enquiry and save the reference number. Use it if you later ask about Defence land query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "planning",
+      "name": "Ministry of Planning, Investment and Economic Development",
+      "icon": "Briefcase",
+      "description": "National development plans, investment certificates and official statistics coordination sit with this ministry.",
+      "services": [
+        {
+          "name": "Investment certificate",
+          "description": "Apply for a federal investment certificate for a project."
+        },
+        {
+          "name": "National development plan extract",
+          "description": "Read the section of the national development plan that covers a sector."
+        },
+        {
+          "name": "Project registration",
+          "description": "Register a donor-funded project with the planning ministry."
+        }
+      ],
+      "commonIssues": [
+        "Investment certificate does not show the applicant in Somalia",
+        "National development plan extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Planning, Investment and Economic Development record"
+      ],
+      "documentTips": [
+        "Start Investment certificate only after the identity document matches the spelling held by Ministry of Planning, Investment and Economic Development.",
+        "Keep the receipt for National development plan extract; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Investment certificate",
+          "steps": [
+            {
+              "title": "Confirm Investment certificate",
+              "body": "Check that Ministry of Planning, Investment and Economic Development is the body that accepts Investment certificate for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Investment certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Investment certificate and save the reference number. Use it if you later ask about Project registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Irrigation",
+      "icon": "Wheat",
+      "description": "Crop programmes, irrigation and plant protection at federal level are this ministry's field, with member states running local extension.",
+      "services": [
+        {
+          "name": "Irrigation scheme query",
+          "description": "Ask which federal irrigation scheme covers a district."
+        },
+        {
+          "name": "Plant protection notice",
+          "description": "Read a plant-pest notice issued for a riverine region."
+        },
+        {
+          "name": "Seed programme",
+          "description": "Ask how a district joins a federal seed distribution."
+        }
+      ],
+      "commonIssues": [
+        "Irrigation scheme query does not show the applicant in Somalia",
+        "Plant protection notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture and Irrigation record"
+      ],
+      "documentTips": [
+        "Start Irrigation scheme query only after the identity document matches the spelling held by Ministry of Agriculture and Irrigation.",
+        "Keep the receipt for Plant protection notice; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Irrigation scheme query",
+          "steps": [
+            {
+              "title": "Confirm Irrigation scheme query",
+              "body": "Check that Ministry of Agriculture and Irrigation is the body that accepts Irrigation scheme query for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Irrigation scheme query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Irrigation scheme query and save the reference number. Use it if you later ask about Seed programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "livestock",
+      "name": "Ministry of Livestock, Forestry and Range",
+      "icon": "Leaf",
+      "description": "Livestock export health papers, range and forestry rules are handled here, separate from crop agriculture.",
+      "services": [
+        {
+          "name": "Livestock export health paper",
+          "description": "Request the health paper required before livestock are exported."
+        },
+        {
+          "name": "Range use query",
+          "description": "Ask the rules for grazing on a named range."
+        },
+        {
+          "name": "Forestry permit",
+          "description": "Apply for a permit before cutting timber in a federal forest area."
+        }
+      ],
+      "commonIssues": [
+        "Livestock export health paper does not show the applicant in Somalia",
+        "Range use query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Livestock, Forestry and Range record"
+      ],
+      "documentTips": [
+        "Start Livestock export health paper only after the identity document matches the spelling held by Ministry of Livestock, Forestry and Range.",
+        "Keep the receipt for Range use query; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Livestock export health paper",
+          "steps": [
+            {
+              "title": "Confirm Livestock export health paper",
+              "body": "Check that Ministry of Livestock, Forestry and Range is the body that accepts Livestock export health paper for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Livestock export health paper. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Livestock export health paper and save the reference number. Use it if you later ask about Forestry permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ports",
+      "name": "Ministry of Ports and Marine Transport",
+      "icon": "Anchor",
+      "description": "Federal oversight of ports and marine transport, including coordination with port authorities, sits with this ministry.",
+      "services": [
+        {
+          "name": "Port clearance query",
+          "description": "Ask which papers a vessel needs for clearance at Mogadishu, Kismayo or Bosaso."
+        },
+        {
+          "name": "Seafarer document",
+          "description": "Ask how a seafarer document is issued or replaced."
+        },
+        {
+          "name": "Marine incident report",
+          "description": "Report a marine incident to the ministry's transport office."
+        }
+      ],
+      "commonIssues": [
+        "Port clearance query does not show the applicant in Somalia",
+        "Seafarer document was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Ports and Marine Transport record"
+      ],
+      "documentTips": [
+        "Start Port clearance query only after the identity document matches the spelling held by Ministry of Ports and Marine Transport.",
+        "Keep the receipt for Seafarer document; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Port clearance query",
+          "steps": [
+            {
+              "title": "Confirm Port clearance query",
+              "body": "Check that Ministry of Ports and Marine Transport is the body that accepts Port clearance query for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Port clearance query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Port clearance query and save the reference number. Use it if you later ask about Marine incident report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport and Civil Aviation",
+      "icon": "Plane",
+      "description": "Civil aviation, airports and land transport policy at federal level are this ministry's mandate.",
+      "services": [
+        {
+          "name": "Air operator query",
+          "description": "Ask what an air operator must file with the civil aviation authority."
+        },
+        {
+          "name": "Airport pass",
+          "description": "Apply for an airport pass at a federal airport."
+        },
+        {
+          "name": "Road transport licence",
+          "description": "Ask which federal licence a commercial road operator needs."
+        }
+      ],
+      "commonIssues": [
+        "Air operator query does not show the applicant in Somalia",
+        "Airport pass was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport and Civil Aviation record"
+      ],
+      "documentTips": [
+        "Start Air operator query only after the identity document matches the spelling held by Ministry of Transport and Civil Aviation.",
+        "Keep the receipt for Airport pass; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Air operator query",
+          "steps": [
+            {
+              "title": "Confirm Air operator query",
+              "body": "Check that Ministry of Transport and Civil Aviation is the body that accepts Air operator query for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Air operator query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Air operator query and save the reference number. Use it if you later ask about Road transport licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Social Affairs",
+      "icon": "HandHeart",
+      "description": "Labour rules, occupational safety and federal social-affairs programmes are grouped in this ministry.",
+      "services": [
+        {
+          "name": "Work contract complaint",
+          "description": "Lodge a complaint about a work contract with the labour ministry."
+        },
+        {
+          "name": "Social affairs assistance",
+          "description": "Ask which federal social-affairs programme a household in Banadir can use."
+        },
+        {
+          "name": "Foreign worker quota",
+          "description": "Ask whether a foreign worker needs a quota approval."
+        }
+      ],
+      "commonIssues": [
+        "Work contract complaint does not show the applicant in Somalia",
+        "Social affairs assistance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour and Social Affairs record"
+      ],
+      "documentTips": [
+        "Start Work contract complaint only after the identity document matches the spelling held by Ministry of Labour and Social Affairs.",
+        "Keep the receipt for Social affairs assistance; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Work contract complaint",
+          "steps": [
+            {
+              "title": "Confirm Work contract complaint",
+              "body": "Check that Ministry of Labour and Social Affairs is the body that accepts Work contract complaint for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Work contract complaint. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Work contract complaint and save the reference number. Use it if you later ask about Foreign worker quota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-works",
+      "name": "Ministry of Public Works, Reconstruction and Housing",
+      "icon": "Building2",
+      "description": "Federal public buildings, reconstruction standards and housing policy are directed by this ministry.",
+      "services": [
+        {
+          "name": "Reconstruction permit pointer",
+          "description": "Ask whether a reconstruction project needs a federal or a member-state permit."
+        },
+        {
+          "name": "Public building tender notice",
+          "description": "Read a tender notice for a federal public building."
+        },
+        {
+          "name": "Housing programme query",
+          "description": "Ask whether a district is included in a federal housing programme."
+        }
+      ],
+      "commonIssues": [
+        "Reconstruction permit pointer does not show the applicant in Somalia",
+        "Public building tender notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Works, Reconstruction and Housing record"
+      ],
+      "documentTips": [
+        "Start Reconstruction permit pointer only after the identity document matches the spelling held by Ministry of Public Works, Reconstruction and Housing.",
+        "Keep the receipt for Public building tender notice; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reconstruction permit pointer",
+          "steps": [
+            {
+              "title": "Confirm Reconstruction permit pointer",
+              "body": "Check that Ministry of Public Works, Reconstruction and Housing is the body that accepts Reconstruction permit pointer for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Reconstruction permit pointer. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Reconstruction permit pointer and save the reference number. Use it if you later ask about Housing programme query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy and Water Resources",
+      "icon": "Zap",
+      "description": "Electricity policy, water resources and federal energy projects are coordinated here.",
+      "services": [
+        {
+          "name": "Electricity licence query",
+          "description": "Ask which licence a generation project needs."
+        },
+        {
+          "name": "Water point project",
+          "description": "Ask about a federal water-point project in a district."
+        },
+        {
+          "name": "Energy import notice",
+          "description": "Read a notice on fuel or electricity imports."
+        }
+      ],
+      "commonIssues": [
+        "Electricity licence query does not show the applicant in Somalia",
+        "Water point project was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy and Water Resources record"
+      ],
+      "documentTips": [
+        "Start Electricity licence query only after the identity document matches the spelling held by Ministry of Energy and Water Resources.",
+        "Keep the receipt for Water point project; local counters in Somalia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity licence query",
+          "steps": [
+            {
+              "title": "Confirm Electricity licence query",
+              "body": "Check that Ministry of Energy and Water Resources is the body that accepts Electricity licence query for a resident of Somalia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity licence query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity licence query and save the reference number. Use it if you later ask about Energy import notice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
